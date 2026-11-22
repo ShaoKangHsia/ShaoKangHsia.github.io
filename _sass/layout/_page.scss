@@ -107,6 +107,127 @@
   }
 }
 
+/* Selected Projects cards on the home page */
+.selected-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.selected-project {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e9e4f4;
+  border-radius: 16px;
+  background: #fff;
+  color: #29243b;
+}
+
+.selected-project__media {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ede8fb, #f5f1fd 55%, #dfe9fa);
+
+  img,
+  iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  img {
+    object-fit: cover;
+  }
+}
+
+.selected-project__placeholder {
+  color: #a48bd8;
+  font-size: 1.8rem;
+  font-weight: 700;
+  opacity: 0.7;
+}
+
+.selected-project__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.25rem;
+
+  h3 {
+    margin: 0 0 0.35rem;
+    color: inherit;
+    font-size: 1.3rem;
+  }
+
+  .selected-project__venue {
+    margin: 0 0 0.9rem;
+    color: #9474ce;
+    font-weight: 700;
+  }
+
+  .selected-project__description {
+    margin: 0 0 1.5rem;
+    color: #615b74;
+    line-height: 1.55;
+  }
+}
+
+.selected-project__footer {
+  margin-top: auto;
+}
+
+.selected-project__tags,
+.selected-project__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.selected-project__tags {
+  margin-bottom: 0.9rem;
+  color: #9474ce;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.page__content .selected-project__links a {
+  display: inline-block;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid #e9e4f4;
+  border-radius: 999px;
+  color: #615b74;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    border-color: #9474ce;
+  }
+
+  &.selected-project__video {
+    border-color: #9474ce;
+    background: #9474ce;
+    color: #fff;
+  }
+}
+
+html[data-theme="dark"] .selected-project {
+  border-color: #4d4860;
+  background: #34313f;
+  color: #f3f0fa;
+
+  .selected-project__description,
+  .selected-project__paper {
+    color: #d5d0e1;
+  }
+}
+
 .page__content,
 .archive {
   :is(h1, h2, h3, h4, h5, h6)[id] {
