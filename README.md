@@ -10,10 +10,8 @@ For later updates, push changes to `main` and check the **Actions** tab for `Dep
 
 ## 修改內容
 
-- `_pages/about.md`：首頁與聯絡資訊
-- `_pages/research.md`：研究方向和專案
+- `_pages/about.md`：首頁、研究方向、專案與聯絡資訊
 - `_pages/publications.md`：論文
-- `_pages/teaching.md`：教學
 - `_pages/cv.md`：網頁版履歷
 - `_data/navigation.yml`：導覽列
 - `_config.yml`：網站名稱、連結和側邊欄
@@ -22,6 +20,14 @@ For later updates, push changes to `main` and check the **Actions** tab for `Dep
 
 上線前請核對公開的 CV PDF，特別是電子郵件、預期畢業時間、論文狀態和教學資訊。
 
-若要在本機預覽，依照 [Academic Pages README](https://github.com/academicpages/academicpages.github.io#running-locally) 安裝 Ruby、Bundler 和 Node.js，執行 `bundle install`、`npm install`、`npm run build:js`，再執行 `bundle exec jekyll serve`。瀏覽 `http://localhost:4000`。
+## 本機預覽（Windows）
+
+這台電腦的 Ruby 與 Jekyll 套件已安裝在 Git 忽略的 `local/` 目錄。於專案根目錄開啟 PowerShell，執行：
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\preview.ps1
+```
+
+開啟 [http://127.0.0.1:4000/](http://127.0.0.1:4000/) 即可預覽。修改內容後，Jekyll 會重新建置並更新頁面；按 `Ctrl+C` 停止。這些預覽檔案與依賴套件不會加入 Git。若換到另一台電腦，需先安裝 Ruby、Bundler 與 Gemfile 套件，或重新建立 `local/` 環境。
 
 The original template is MIT licensed; see [LICENSE](LICENSE).

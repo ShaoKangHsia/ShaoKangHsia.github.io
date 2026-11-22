@@ -30,4 +30,4 @@ Python, C/C++, C#, PyTorch, TensorFlow, OpenCV, LLM/VLM agents, retrieval-augmen
 
 Graduate Teaching Assistant for Toy Design and Measurement and Control Systems at Purdue University; Undergraduate Teaching Assistant for Control Systems at National Tsing Hua University. Reviewer for CHI, IEEE VR, UIST, and IMWUT.
 
-See the [Teaching](/teaching/) and [Publications](/publications/) pages for details.
+See the [Publications](/publications/) page for research papers.
