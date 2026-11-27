@@ -23,7 +23,7 @@ repository               : "ShaoKangHsia/ShaoKangHsia.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "sh-monogram.svg" # Replace with a new portrait later if desired
+  avatar           : "headshot.png"
   name             : "Shao-Kang Hsia"
   pronouns         : # example: "she/her"
   bio              : "PhD student | AI agents for physical-world tasks, multimodal systems, and augmented reality."
